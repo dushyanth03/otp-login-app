@@ -58,7 +58,7 @@ pipeline {
             emailext(
                 to: 'dshnthr@gmail.com',
                 subject: 'Jenkins Build SUCCESS',
-                body: 'OTP Login App Pipeline Build Successful'
+                body: 'F1 Portal Pipeline Build Successful'
             )
         }
 
@@ -67,7 +67,7 @@ pipeline {
             emailext(
                 to: 'dshnthr@gmail.com',
                 subject: 'Jenkins Build FAILED',
-                body: 'OTP Login App Pipeline Failed'
+                body: 'F1 Portal Pipeline Build Failed'
             )
         }
     }
