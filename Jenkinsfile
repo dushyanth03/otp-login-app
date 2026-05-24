@@ -17,7 +17,7 @@ pipeline {
         stage('Clone Repository') {
             steps {
                 git branch: 'main',
-                url: 'https://github.com/Mayur-2403/otp-login-app.git'
+                url: 'https://github.com/dushyanth03/otp-login-app.git'
             }
         }
 
@@ -52,20 +52,23 @@ pipeline {
     }
 
     post {
-    success {
-        emailext(
-            to: 'mayur240307@gmail.com',
-            subject: 'Jenkins Build SUCCESS',
-            body: 'OTP Login App Pipeline Build Successful'
-        )
-    }
 
-    failure {
-        emailext(
-            to: 'mayur240307@gmail.com',
-            subject: 'Jenkins Build FAILED',
-            body: 'OTP Login App Pipeline Failed'
-        )
+        success {
+
+            emailext(
+                to: 'dshnthr@gmail.com',
+                subject: 'Jenkins Build SUCCESS',
+                body: 'OTP Login App Pipeline Build Successful'
+            )
+        }
+
+        failure {
+
+            emailext(
+                to: 'dshnthr@gmail.com',
+                subject: 'Jenkins Build FAILED',
+                body: 'OTP Login App Pipeline Failed'
+            )
+        }
     }
-}
 }
